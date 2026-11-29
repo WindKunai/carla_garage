@@ -1,4 +1,4 @@
-**NOTE**: This repository contains code from a master's thesis project which builds on the <a href="https://github.com/autonomousvision/carla_garage">carla_garage</a> repository, which repository this repository is a fork of, and the TransFuser++ autonomous driving model.
+**NOTE**: This repository contains code from a master's thesis project which builds on both the <a href="https://github.com/autonomousvision/carla_garage">carla_garage</a> repository and the further works of Andreas Winje's <a href="https://github.com/andreas122001/temporal_garage/">temporal_garage</a>, which repository this repository is a fork of, and the TransFuser++ autonomous driving model.
 
 Below is the README from the original <a href="https://github.com/autonomousvision/carla_garage">carla_garage</a> repository.
 
